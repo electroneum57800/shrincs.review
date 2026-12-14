@@ -1,0 +1,1 @@
+I'll start by exploring the environment to understand the protocol, the question, and the required template.<tool_call>bash<arg_key>command</arg_key><arg_value>pwd && ls -la</arg_value></tool_call><tool_call>bash<arg_key>command</arg_key><arg_value>ls -la / 2>/dev/null; echo "---"; ls -la ~ 2>/dev/null</arg_value></tool_call>
